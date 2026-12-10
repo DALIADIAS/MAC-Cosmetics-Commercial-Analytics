@@ -40,7 +40,7 @@ Provides a consolidated overview of commercial performance through interactive K
 Evaluates product-level revenue, units sold and profitability to identify commercial opportunities.
 #### Top 5 Products by Revenue
 
-![Top 5 Products by Revenue](Top%205%20Products%20by%20Revenue.png)
+
 
 #### Product Profitability Matrix
 
