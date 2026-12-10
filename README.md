@@ -48,15 +48,15 @@ Evaluates product-level revenue, units sold and profitability to identify commer
 
 ### 3. Regional Performance Analysis
 Compares geographical sales performance and regional profitability.
-![Regional Performance Analysis](Regional-Performance-Analysis.png)
+![Regional Performance Analysis](Regional%20Performance%20Analysis.png)
 
 ### 4. Category Analysis
 Examines product category contributions to revenue and overall commercial performance.
-![Category Analysis](Category-Analysis.png)
+
 
 ### 5. Channel Performance Analysis
 Evaluates distribution channel performance and revenue contributions.
-![Channel Performance Analysis](Channel-Performance-Analysis.png)
+
 
 ## Data Preparation & Quality Assurance
 
