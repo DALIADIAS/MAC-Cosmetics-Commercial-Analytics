@@ -186,6 +186,25 @@ This solution demonstrates how retail organisations can use commercial intellige
 - Monitor profitability and commercial performance.
 - Reduce repetitive manual reporting.
 
+## Strategic Business Recommendations
+
+Based on the simulated commercial performance analysis, the following recommendations are proposed:
+
+- **Product Portfolio Optimisation:** Prioritise high-revenue and high-margin products while investigating margin improvement opportunities for lower-margin products.
+
+- **Regional Growth Strategy:** Maintain commercial strength in Dublin and Cork while investigating demand and distribution opportunities in smaller regional markets.
+
+- **Category Investment:** Prioritise Foundation and Lips based on their strong revenue contribution and evaluate growth opportunities within underperforming categories.
+
+- **Channel Optimisation:** Assess channel profitability and revenue concentration before allocating additional commercial resources.
+
+- **Revenue Growth Management:** Monitor transaction volume and average revenue per transaction to support pricing, promotional and sales planning.
+
+- **Performance Monitoring:** Establish recurring KPI reviews through refreshable dashboards to identify commercial risks and emerging opportunities.
+
+*These recommendations are illustrative and require validation using actual commercial data before implementation.*
+
+
 ## Project File
 
 [Download the Excel Analytics Workbook](MAC%20Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
