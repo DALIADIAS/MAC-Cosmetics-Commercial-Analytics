@@ -34,7 +34,6 @@ The project simulates a real-world commercial reporting environment, transformin
 - Dashboard Design
 - Business Intelligence and Reporting
 
-## Analytical Framework
 ### 1. Executive Dashboard
 Provides a comprehensive overview of commercial performance through interactive KPI reporting, product profitability analysis, regional performance, category performance and dynamic executive business insights.
 
@@ -66,7 +65,7 @@ Provides a comprehensive overview of commercial performance through interactive 
 
 *Note: All reported figures are based on synthetic data created for this independent analytics portfolio project and do not represent actual MAC Cosmetics financial performance.*
 
-
+## Analytical Framework
 ### 2. Product Performance Analysis
 Evaluates product-level revenue, units sold and profitability to identify commercial opportunities.
 
