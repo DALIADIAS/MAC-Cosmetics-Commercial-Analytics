@@ -1,35 +1,12 @@
 # MAC Cosmetics | Commercial Intelligence & Sales Analytics 
-### 1. Executive Dashboard
+## Project Access
 
-Provides a comprehensive overview of commercial performance through interactive KPI reporting, product profitability analysis, regional performance, category performance and dynamic executive business insights.
+[Download the Interactive Excel Analytics Workbook](https://raw.githubusercontent.com/DALIADIAS/MAC-Cosmetics-Commercial-Analytics/main/MAC%20Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
 
-**Key Performance Indicators:**
+For the best interactive experience, download the workbook and open it using Microsoft Excel Desktop.
 
-| Metric | Performance |
-|---|---:|
-| Total Revenue | €4,036,436 |
-| Total Gross Profit | €2,574,816 |
-| Gross Profit Margin | 63.79% |
-| Total Units Sold | 119,103 |
-| Total Transactions | 1,000 |
-| Average Revenue per Transaction | €4,036 |
+This independent portfolio project uses synthetic retail data and is not affiliated with MAC Cosmetics.
 
-**Dashboard Capabilities:**
-
-- Interactive regional filtering through Excel slicers.
-- Dynamic KPI calculations and executive business insights.
-- Revenue and profitability analysis by product category.
-- Geographical sales and profitability analysis.
-- Identification of the top five revenue-generating products.
-- Product profitability matrix comparing revenue, profit margins and units sold.
-- Executive-level commercial performance monitoring.
-
-![Executive Dashboard](Executive%20Dashboard.png)
-
-[View Executive Dashboard](Executive%20Dashboard.png)
-
-
-*Note: All reported figures are based on synthetic data created for this independent analytics portfolio project and do not represent actual MAC Cosmetics financial performance.*
 
 ## Project Overview
 
@@ -62,6 +39,38 @@ The project simulates a real-world commercial reporting environment, transformin
 
 ### 1. Executive Dashboard
 Provides a consolidated overview of commercial performance through interactive KPIs, sales trends and profitability metrics.
+### 1. Executive Dashboard
+
+Provides a comprehensive overview of commercial performance through interactive KPI reporting, product profitability analysis, regional performance, category performance and dynamic executive business insights.
+
+**Key Performance Indicators:**
+
+| Metric | Performance |
+|---|---:|
+| Total Revenue | €4,036,436 |
+| Total Gross Profit | €2,574,816 |
+| Gross Profit Margin | 63.79% |
+| Total Units Sold | 119,103 |
+| Total Transactions | 1,000 |
+| Average Revenue per Transaction | €4,036 |
+
+**Dashboard Capabilities:**
+
+- Interactive regional filtering through Excel slicers.
+- Dynamic KPI calculations and executive business insights.
+- Revenue and profitability analysis by product category.
+- Geographical sales and profitability analysis.
+- Identification of the top five revenue-generating products.
+- Product profitability matrix comparing revenue, profit margins and units sold.
+- Executive-level commercial performance monitoring.
+
+![Executive Dashboard](Executive%20Dashboard.png)
+
+[View Executive Dashboard](Executive%20Dashboard.png)
+
+
+*Note: All reported figures are based on synthetic data created for this independent analytics portfolio project and do not represent actual MAC Cosmetics financial performance.*
+
 
 ### 2. Product Performance Analysis
 Evaluates product-level revenue, units sold and profitability to identify commercial opportunities.
