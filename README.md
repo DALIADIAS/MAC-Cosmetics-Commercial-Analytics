@@ -36,9 +36,6 @@ The project simulates a real-world commercial reporting environment, transformin
 - Business Intelligence and Reporting
 
 ## Analytical Framework
-
-### 1. Executive Dashboard
-Provides a consolidated overview of commercial performance through interactive KPIs, sales trends and profitability metrics.
 ### 1. Executive Dashboard
 
 Provides a comprehensive overview of commercial performance through interactive KPI reporting, product profitability analysis, regional performance, category performance and dynamic executive business insights.
