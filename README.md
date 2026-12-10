@@ -186,6 +186,26 @@ This solution demonstrates how retail organisations can use commercial intellige
 - Monitor profitability and commercial performance.
 - Reduce repetitive manual reporting.
 
+## KPI Calculation Methodology
+
+| Key Performance Indicator | Calculation |
+|---|---|
+| Total Revenue | Sum of (Quantity Sold × Unit Selling Price) |
+| Total Cost | Sum of (Quantity Sold × Unit Cost) |
+| Gross Profit | Total Revenue − Total Cost |
+| Gross Profit Margin (%) | Gross Profit / Total Revenue × 100 |
+| Total Units Sold | Sum of Quantity Sold |
+| Total Transactions | Count of Transactions |
+| Average Revenue per Transaction | Total Revenue / Total Transactions |
+| Revenue Growth (%) | (Current Revenue − Previous Revenue) / Previous Revenue × 100 |
+| Revenue Contribution (%) | Segment Revenue / Total Revenue × 100 |
+| Transaction Growth (%) | (Current Transactions − Previous Transactions) / Previous Transactions × 100 |
+| Average Revenue Growth (%) | (Current Average Revenue − Previous Average Revenue) / Previous Average Revenue × 100 |
+
+These metrics support consistent commercial performance measurement across products, categories, regions and sales channels.
+
+Gross profit excludes operating expenses, marketing costs, distribution expenses and taxes.
+
 ## Strategic Business Recommendations
 
 Based on the simulated commercial performance analysis, the following recommendations are proposed:
