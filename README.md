@@ -56,6 +56,7 @@ Evaluates product-level commercial performance by comparing revenue and profit m
 
 
 
+
 ### 3. Regional Performance Analysis
 Compares geographical sales performance and regional profitability.
 
