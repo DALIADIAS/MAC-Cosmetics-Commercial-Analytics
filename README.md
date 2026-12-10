@@ -24,9 +24,10 @@ Provides a comprehensive overview of commercial performance through interactive 
 - Product profitability matrix comparing revenue, profit margins and units sold.
 - Executive-level commercial performance monitoring.
 
-![Executive Dashboard](Executive-Dashboard.png)
+![Executive Dashboard](Executive%20Dashboard.png)
 
-[View Executive Dashboard](Executive-Dashboard.png)
+[View Executive Dashboard](Executive%20Dashboard.png)
+
 
 *Note: All reported figures are based on synthetic data created for this independent analytics portfolio project and do not represent actual MAC Cosmetics financial performance.*
 
