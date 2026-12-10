@@ -127,6 +127,30 @@ Analyses sales revenue, profitability and commercial performance across differen
 ![Channel Performance Analysis](Channel%20Performance%20Analysis.png)
 
 [View Channel Performance Analysis](Channel%20Performance%20Analysis.png)
+### 6. Weekly Revenue Drivers Analysis
+
+Analyses week-on-week changes in transaction volume and average revenue per transaction to understand the underlying drivers of revenue growth, identify commercial volatility and support data-driven sales strategies.
+
+**Key Business Insights:**
+
+- Transaction growth demonstrates greater volatility than average revenue growth across the reporting period.
+- A significant transaction growth spike of approximately 140% is observed during the first quarter.
+- Average revenue growth remains comparatively stable, with periodic positive and negative fluctuations.
+- Opposing movements in transaction growth and average revenue growth indicate potential trade-offs between sales volume and transaction value.
+- Monitoring both revenue drivers supports more informed promotional, pricing and commercial planning decisions.
+
+**Analytical Capabilities:**
+
+- Week-on-week growth analysis.
+- Revenue driver analysis.
+- Time-series visualisation.
+- Commercial volatility assessment.
+- Transaction volume and average transaction value analysis.
+
+![Weekly Revenue Drivers Analysis](Weekly%20Revenue%20Drivers%20Analysis.png)
+
+[View Weekly Revenue Drivers Analysis](Weekly%20Revenue%20Drivers%20Analysis.png)
+
 
 
 
