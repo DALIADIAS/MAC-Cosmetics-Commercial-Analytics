@@ -38,11 +38,21 @@ Provides a consolidated overview of commercial performance through interactive K
 
 ### 2. Product Performance Analysis
 Evaluates product-level revenue, units sold and profitability to identify commercial opportunities.
-#### Top 5 Products by Revenue
 
+#### Top 5 Products by Revenue
+Identifies the five highest revenue-generating products to support commercial decision-making, product prioritisation and sales growth strategies.
+
+![Top 5 Products by Revenue](Top%205%20Products%20by%20Revenue.png)
+
+[View Top 5 Products by Revenue](Top%205%20Products%20by%20Revenue.png)
 
 
 #### Product Profitability Matrix
+Evaluates product-level commercial performance by comparing revenue and profit margins through a bubble chart, identifying high-value products, profitability opportunities and strategic product positioning.
+
+![Product Profitability Matrix](Product%20Profitability%20Matrix.png)
+
+[View Product Profitability Matrix](Product%20Profitability%20Matrix.png)
 
 
 
@@ -53,9 +63,13 @@ Compares geographical sales performance and regional profitability.
 Examines product category contributions to revenue and overall commercial performance.
 
 
-### 5. Channel Performance Analysis
-Evaluates distribution channel performance and revenue contributions.
+### 5. Channel Performance Analysis 
+Analyses sales revenue, profitability and commercial performance across different sales channels to identify high-performing distribution channels and opportunities for business growth.
+
 ![Channel Performance Analysis](Channel%20Performance%20Analysis.png)
+
+[View Channel Performance Analysis](Channel%20Performance%20Analysis.png)
+
 
 
 ## Data Preparation & Quality Assurance
