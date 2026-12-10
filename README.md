@@ -124,12 +124,22 @@ Evaluates revenue generation and gross profitability across product categories t
 
 [View Category Performance Analysis](Category%20Performance%20Analysis.png)
 
-### 5. Channel Performance Analysis 
-Analyses sales revenue, profitability and commercial performance across different sales channels to identify high-performing distribution channels and opportunities for business growth.
+### Channel Performance Analysis
+Evaluates revenue generation and gross profitability across distribution channels to identify commercial strengths, channel dependencies and opportunities for sales optimisation.
+
+**Analytical Objectives:**
+
+- Identify the highest-performing sales channels.
+- Evaluate revenue contribution and profitability across channels.
+- Assess channel revenue concentration and commercial dependency.
+- Identify opportunities for channel-specific growth.
+- Support strategic resource allocation and distribution planning.
 
 ![Channel Performance Analysis](Channel%20Performance%20Analysis.png)
 
 [View Channel Performance Analysis](Channel%20Performance%20Analysis.png)
+
+
 ### 6. Weekly Revenue Drivers Analysis
 
 Analyses week-on-week changes in transaction volume and average revenue per transaction to understand the underlying drivers of revenue growth, identify commercial volatility and support data-driven sales strategies.
