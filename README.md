@@ -55,6 +55,7 @@ Examines product category contributions to revenue and overall commercial perfor
 
 ### 5. Channel Performance Analysis
 Evaluates distribution channel performance and revenue contributions.
+![Channel Performance Analysis](Channel%20Performance%20Analysis.png)
 
 
 ## Data Preparation & Quality Assurance
