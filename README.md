@@ -7,7 +7,6 @@ For the best interactive experience, download the workbook and open it using Mic
 
 This independent portfolio project uses synthetic retail data and is not affiliated with MAC Cosmetics.
 
-
 ## Project Overview
 
 An end-to-end retail analytics project designed to evaluate commercial performance, sales trends, profitability, product performance and regional distribution within the cosmetics industry.
@@ -37,7 +36,6 @@ The project simulates a real-world commercial reporting environment, transformin
 
 ## Analytical Framework
 ### 1. Executive Dashboard
-
 Provides a comprehensive overview of commercial performance through interactive KPI reporting, product profitability analysis, regional performance, category performance and dynamic executive business insights.
 
 **Key Performance Indicators:**
