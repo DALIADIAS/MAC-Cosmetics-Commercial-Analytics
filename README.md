@@ -1,7 +1,7 @@
 # MAC Cosmetics | Commercial Intelligence & Sales Analytics
 ## Executive Dashboard
 
-![MAC Cosmetics Executive Dashboard](Executive-Dashboard.png)
+
 
 ---
 ## Project Overview
@@ -44,19 +44,18 @@ Evaluates product-level revenue, units sold and profitability to identify commer
 
 #### Product Profitability Matrix
 
-![Product Profitability Matrix](Product%20Profotability%20Matrix.png)
+
 
 ### 3. Regional Performance Analysis
 Compares geographical sales performance and regional profitability.
-![Regional Performance Analysis](Regional%20Performance%20Analysis.png)
 
 ### 4. Category Analysis
 Examines product category contributions to revenue and overall commercial performance.
-![Category Performance Analysis](Category%20Performance%20Analysis.png)
+
 
 ### 5. Channel Performance Analysis
 Evaluates distribution channel performance and revenue contributions.
-![Channel Performance Analysis](Channel%20Performance%20Analysis.png)
+
 
 ## Data Preparation & Quality Assurance
 
