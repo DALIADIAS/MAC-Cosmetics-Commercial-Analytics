@@ -48,11 +48,20 @@ Identifies the five highest revenue-generating products to support commercial de
 
 
 #### Product Profitability Matrix
-Evaluates product-level commercial performance by comparing revenue and profit margins through a bubble chart, identifying high-value products, profitability opportunities and strategic product positioning.
 
-![Product Profitability Matrix](Product%20Profotability%20Matrix.png)
+Evaluates product-level revenue and profit margins through a bubble chart to identify commercially valuable products, margin improvement opportunities and strategic product prioritisation.
 
-[View Product Profitability Matrix](Product%20Profotability%20Matrix.png)
+**Key Business Insights:**
+
+- MAC Lipglass achieves the highest profit margin at approximately 68.2%.
+- MAC Studio Fix Fluid generates the highest revenue.
+- MAC Matte Lipstick demonstrates a strong balance between revenue and profitability.
+- MAC Studio Radiance presents an opportunity for margin optimisation despite its high revenue contribution.
+
+![Product Profitability Matrix](Product%20Profitability%20Matrix.png)
+
+[View Product Profitability Matrix](Product%20Profitability%20Matrix.png)
+
 
 
 
