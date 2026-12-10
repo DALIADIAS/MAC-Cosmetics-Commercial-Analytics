@@ -19,7 +19,7 @@ The project simulates a real-world commercial reporting environment, transformin
 - Assess distribution channel effectiveness.
 - Support data-driven commercial decision-making.
 
-## Tools & Technologies
+## Tools & Technologies 
 
 - Advanced Microsoft Excel
 - Power Query
