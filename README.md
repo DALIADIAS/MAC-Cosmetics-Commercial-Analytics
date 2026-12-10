@@ -7,6 +7,24 @@ For the best interactive experience, download the workbook and open it using Mic
 
 This independent portfolio project uses synthetic retail data and is not affiliated with MAC Cosmetics.
 
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Business Objectives](#business-objectives)
+- [Tools & Technologies](#tools--technologies)
+- [Executive Dashboard](#1-executive-dashboard)
+- [Product Performance Analysis](#2-product-performance-analysis)
+- [Regional Revenue & Profitability Analysis](#3-regional-revenue--profitability-analysis)
+- [Category Analysis](#4-category-analysis)
+- [Channel Performance Analysis](#channel-performance-analysis)
+- [Weekly Revenue Drivers Analysis](#6-weekly-revenue-drivers-analysis)
+- [Data Preparation & Quality Assurance](#data-preparation--quality-assurance)
+- [KPI Calculation Methodology](#kpi-calculation-methodology)
+- [Strategic Business Recommendations](#strategic-business-recommendations)
+- [Business Value](#business-value)
+- [Data Disclaimer](#data-disclaimer)
+- [Author](#author)
+
 ## Project Overview
 
 An end-to-end retail analytics project designed to evaluate commercial performance, sales trends, profitability, product performance and regional distribution within the cosmetics industry.
