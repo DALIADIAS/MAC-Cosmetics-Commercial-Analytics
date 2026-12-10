@@ -62,8 +62,22 @@ Evaluates product-level revenue and profit margins through a bubble chart to ide
 
 [View Product Profitability Matrix](Product%20Profitability%20Matrix.png)
 
-### 3. Regional Performance Analysis
-Compares geographical sales performance and regional profitability.
+### 3. Regional Revenue & Profitability Analysis
+Evaluates geographical revenue distribution and gross profitability to identify high-performing markets, regional revenue concentration and opportunities for commercial expansion.
+
+**Key Business Insights:**
+
+- Dublin is the leading market, generating €1,628,700 in revenue and €1,036,233 in gross profit.
+- Cork is the second-largest market, contributing €901,354 in revenue and €576,486 in gross profit.
+- Dublin and Cork collectively account for approximately 62.7% of total revenue, indicating significant geographical revenue concentration.
+- Galway represents the third-largest regional market, generating €625,248 in revenue.
+- Waterford records the lowest revenue and gross profit, highlighting an opportunity to investigate regional growth potential.
+- Gross profit margins remain relatively consistent across all six markets, at approximately 64%.
+
+![Regional Revenue and Profitability Analysis](Regional%20Revenue%20and%20Profitability%20Analysis.png)
+
+[View Regional Revenue and Profitability Analysis](Regional%20Revenue%20and%20Profitability%20Analysis.png)
+
 
 ### 4. Category Analysis
 Evaluates revenue generation and gross profitability across product categories to identify commercial strengths, portfolio performance and opportunities for strategic growth.
