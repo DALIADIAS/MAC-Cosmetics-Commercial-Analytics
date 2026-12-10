@@ -50,9 +50,9 @@ Identifies the five highest revenue-generating products to support commercial de
 #### Product Profitability Matrix
 Evaluates product-level commercial performance by comparing revenue and profit margins through a bubble chart, identifying high-value products, profitability opportunities and strategic product positioning.
 
-![Product Profitability Matrix](Product%20Profitability%20Matrix.png)
+![Product Profitability Matrix](Product%20Profotability%20Matrix.png)
 
-[View Product Profitability Matrix](Product%20Profitability%20Matrix.png)
+[View Product Profitability Matrix](Product%20Profotability%20Matrix.png)
 
 
 
