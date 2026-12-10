@@ -62,16 +62,23 @@ Evaluates product-level revenue and profit margins through a bubble chart to ide
 
 [View Product Profitability Matrix](Product%20Profitability%20Matrix.png)
 
-
-
-
-
 ### 3. Regional Performance Analysis
 Compares geographical sales performance and regional profitability.
 
 ### 4. Category Analysis
-Examines product category contributions to revenue and overall commercial performance.
+Evaluates revenue generation and gross profitability across product categories to identify commercial strengths, portfolio performance and opportunities for strategic growth.
 
+**Key Business Insights:**
+
+- Foundation is the leading category, generating €1,199,774 in revenue and €742,382 in gross profit.
+- Lips is the second-highest performing category, generating over €1 million in revenue.
+- Lips achieves the highest gross profit margin at approximately 66.5%.
+- Skincare records the lowest revenue and gross profit, presenting an opportunity for further commercial investigation.
+- Foundation and Lips collectively contribute approximately 54.5% of total revenue.
+
+![Category Performance Analysis](Category%20Performance%20Analysis.png)
+
+[View Category Performance Analysis](Category%20Performance%20Analysis.png)
 
 ### 5. Channel Performance Analysis 
 Analyses sales revenue, profitability and commercial performance across different sales channels to identify high-performing distribution channels and opportunities for business growth.
